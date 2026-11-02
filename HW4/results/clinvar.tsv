@@ -1,0 +1,51 @@
+variant_id	original_id	clinvar_present	clinvar_id	clinvar_accession	clinical_significance	review_status	last_evaluated	conditions	title	canonical_spdi	matching_rule
+21-25592860-T-C	rs10576	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:25592859:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-25603832-A-G	rs116331755	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:25603831:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-25603925-C-T	rs7278284	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:25603924:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-32650278-C-A	rs115683257	yes	544577	VCV000544577.38	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	2026/01/28 00:00	Developmental and epileptic encephalopathy, 53;Early-onset Parkinson disease 20;not provided;not specified	NM_203446.3(SYNJ1):c.2943G>T (p.Met981Ile)	NC_000021.9:32650277:C:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-32656885-A-G	rs114053718	yes	544554	VCV000544554.8	Uncertain significance	criteria provided, multiple submitters, no conflicts	2024/06/24 00:00	Developmental and epileptic encephalopathy, 53;Early-onset Parkinson disease 20;Inborn genetic diseases;not provided	NM_203446.3(SYNJ1):c.2597T>C (p.Ile866Thr)	NC_000021.9:32656884:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-33432763-G-A	rs115458101	yes	749643	VCV000749643.10	Likely benign	criteria provided, single submitter	2025/04/01 00:00	Immunodeficiency 28	NM_005534.4(IFNGR2):c.771G>A (p.Ser257=)	NC_000021.9:33432762:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-37065660-T-G	rs73901831	yes	709520	VCV000709520.10	Benign	criteria provided, single submitter	2026/02/02 00:00	not provided	NM_153682.3(PIGP):c.327A>C (p.Pro109=)	NC_000021.9:37065659:T:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-37072563-T-C	rs2507733	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:37072562:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-37072581-G-A	rs73200245	yes	1670166	VCV001670166.11	Benign	criteria provided, multiple submitters, no conflicts	2026/02/03 00:00	not provided	NM_153682.3(PIGP):c.-22-44C>T	NC_000021.9:37072580:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-43094491-C-T	rs61737060	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:43094490:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-43094699-G-A	rs61737061	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:43094698:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+21-43969150-C-G	rs79309256	no	NA	NA	NA	NA	NA	NA	NA	NC_000021.9:43969149:C:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-17188416-T-C	rs2231495	yes	1168873	VCV001168873.18	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	2026/02/04 00:00	Deficiency of adenosine deaminase 2;not provided;not specified	NM_001282225.2(ADA2):c.1004A>G (p.His335Arg)	NC_000022.11:17188415:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19378003-G-C	rs115877869	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:19378002:G:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19396916-G-A	rs116458396	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:19396915:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19973143-G-A	rs115736959	yes	789863	VCV000789863.3	Benign	criteria provided, single submitter	2018/07/04 00:00	not provided	NM_001670.3(ARVCF):c.2414C>T (p.Ala805Val)	NC_000022.11:19973142:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19979039-C-T	rs76496156	yes	712281	VCV000712281.4	Benign	criteria provided, multiple submitters, no conflicts	2018/03/30 00:00	not provided	NM_001670.3(ARVCF):c.1438G>A (p.Val480Ile)	NC_000022.11:19979038:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19979849-G-A	rs114932611	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:19979848:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19979957-C-G	rs74544696	yes	1180930	VCV001180930.3	Benign	criteria provided, multiple submitters, no conflicts	2021/05/05 00:00	not provided	NM_001670.3(ARVCF):c.1182G>C (p.Arg394=)	NC_000022.11:19979956:C:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19981552-A-G	rs2073747	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:19981551:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19981583-A-G	rs2240717	yes	1260521	VCV001260521.3	Benign	criteria provided, multiple submitters, no conflicts	2021/05/04 00:00	not provided	NM_001670.3(ARVCF):c.524T>C (p.Val175Ala)	NC_000022.11:19981582:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-19981972-G-T	rs33992092	yes	777061	VCV000777061.6	Benign	criteria provided, multiple submitters, no conflicts	2021/05/04 00:00	not provided	NM_001670.3(ARVCF):c.330C>A (p.Val110=)	NC_000022.11:19981971:G:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-21643991-G-A	rs73166641	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:21643990:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-21963972-G-A	rs115663049	yes	4456431	VCV004456431.1	Not provided	NA	NA	NA	NM_001282112.2(TOP3B):c.1155C>T (p.Gly385=)	NC_000022.11:21963971:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-21970233-C-T	rs116048331	yes	3043387	VCV003043387.2	Likely benign	no assertion criteria provided	2019/07/01 00:00	TOP3B-related disorder	NM_001282112.2(TOP3B):c.558G>A (p.Leu186=)	NC_000022.11:21970232:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-23146672-C-T	rs61747143	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:23146671:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-23160983-A-G	rs5759612	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:23160982:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-24183562-C-T	rs114362926	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:24183561:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-24186269-G-A	rs114116736	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:24186268:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-24187416-C-T	rs115131208	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:24187415:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-24188053-C-T	rs74558263	yes	777671	VCV000777671.4	Benign	criteria provided, multiple submitters, no conflicts	2018/05/21 00:00	not provided	NM_019601.4(SUSD2):c.2259C>T (p.Asn753=)	NC_000022.11:24188052:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-30427209-T-C	rs5753130	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:30427208:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-30556036-G-A	rs116808844	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:30556035:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-31091696-C-T	rs11913728	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:31091695:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-31096797-C-T	rs116641021	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:31096796:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-31262170-C-T	rs5997927	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:31262169:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-33304315-G-A	rs113253213	yes	95167	VCV000095167.59	Conflicting classifications of pathogenicity	criteria provided, conflicting classifications	2026/01/22 00:00	Muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A6;Muscular dystrophy-dystroglycanopathy type B6;not provided;not specified	NM_133642.5(LARGE1):c.1644C>T (p.Asn548=)	NC_000022.11:33304314:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-38699844-G-C	rs6001200	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:38699843:G:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39044144-C-T	rs5750728	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:39044143:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39231644-T-C	rs116555717	yes	3305447	VCV003305447.2	Conflicting classifications of pathogenicity	criteria provided, conflicting classifications	2025/12/14 00:00	Inborn genetic diseases;not provided	NM_002608.4(PDGFB):c.434A>G (p.Gln145Arg)	NC_000022.11:39231643:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39231816-T-C	rs17565	yes	725856	VCV000725856.33	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	2026/01/15 00:00	PDGFB-related disorder;not provided	NM_002608.4(PDGFB):c.262A>G (p.Ile88Val)	NC_000022.11:39231815:T:C	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39374483-C-T	rs114689408	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:39374482:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39744238-A-G	rs115302874	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:39744237:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39861847-C-T	rs114714334	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:39861846:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-39862000-A-G	rs75296456	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:39861999:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-40019984-A-G	rs116438980	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:40019983:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-40021491-C-T	rs11914082	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:40021490:C:T	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-44916394-G-A	rs115694109	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:44916393:G:A	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-50177576-C-G	rs35195493	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:50177575:C:G	exact canonical_spdi; GRCh38; zero-based SPDI position
+22-50178377-A-G	rs5771206	no	NA	NA	NA	NA	NA	NA	NA	NC_000022.11:50178376:A:G	exact canonical_spdi; GRCh38; zero-based SPDI position
