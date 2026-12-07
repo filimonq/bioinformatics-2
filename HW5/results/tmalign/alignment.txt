@@ -1,0 +1,28 @@
+URL: https://zhanggroup.org/TM-align/tmp/1796650076158978.html
+Inputs: ESMFold (1), AlphaFold2 rank 001 (2)
+
+ 
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: [email protected] *
+ **************************************************************************
+
+Name of Chain_1: A1796650076158978                                 
+Name of Chain_2: B1796650076158978                                 
+Length of Chain_1:  100 residues
+Length of Chain_2:  100 residues
+
+Aligned length=   88, RMSD=   1.94, Seq_ID=n_identical/n_aligned= 0.909
+TM-score= 0.73619 (if normalized by length of Chain_1)
+TM-score= 0.73619 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+(":" denotes aligned residue pairs of d < 5.0 A, "." denotes other aligned residues)
+MPPRRSIVEVKVLDVQKRRVPNKHYVYIIRVTWSSGSTEAIYRRYSKFFDLQMQMLDKFPMEGGQKDPKQRIIPFLPGK----------I--LFRRSHIRDVAVKRLIPIDE
+:::::::::::::::::::.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.          :  :: ::::::           
+MPPRRSIVEVKVLDVQKRRVPNKHYVYIIRVTWSSGSTEAIYRRYSKFFDLQMQMLDKFPMEGGQKDPKQRIIPFLPGKILFRRSHIRDVAVKR-LIPIDE-----------

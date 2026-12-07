@@ -1,0 +1,89 @@
+<html>
+
+ <head><title>TM-align Server</title></head>
+
+
+ <script type="text/javascript" src="../../jmol/JSmol.min.js"></script>
+ <script type="text/javascript" src="../../jmol/Jmol2.js"></script>
+
+ <body bgcolor=#e0e0f8><h2>TM-align Results</h2>
+
+<ul>
+ <pre>
+ 
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bcc6d4ddd2dbd0dddefcc6d4ddd2dbdbced3c9cc92d3cedb">[email&#160;protected]</a> *
+ **************************************************************************
+
+Name of Chain_1: A1796650076158978                                 
+Name of Chain_2: B1796650076158978                                 
+Length of Chain_1:  100 residues
+Length of Chain_2:  100 residues
+
+Aligned length=   88, RMSD=   1.94, Seq_ID=n_identical/n_aligned= 0.909
+TM-score= 0.73619 (if normalized by length of Chain_1)
+TM-score= 0.73619 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+(":" denotes aligned residue pairs of d < 5.0 A, "." denotes other aligned residues)
+MPPRRSIVEVKVLDVQKRRVPNKHYVYIIRVTWSSGSTEAIYRRYSKFFDLQMQMLDKFPMEGGQKDPKQRIIPFLPGK----------I--LFRRSHIRDVAVKRLIPIDE
+:::::::::::::::::::.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.          :  :: ::::::           
+MPPRRSIVEVKVLDVQKRRVPNKHYVYIIRVTWSSGSTEAIYRRYSKFFDLQMQMLDKFPMEGGQKDPKQRIIPFLPGKILFRRSHIRDVAVKR-LIPIDE-----------
+
+
+ </pre>
+</ul>
+
+<body bgcolor=#e0e0f8><h2>Visualization (Protein-1 in blue and Protein-2 in red)</h2>
+<ul>
+<table>
+<td>
+<b>Superposition of two proteins</b><br>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">jmolInitialize("../../jmol/");
+jmolSetAppletColor("#000000"); jmolApplet(500, "load ./F1796650076158978.pdb; calculate structure rama; select all; cartoons; spacefill off; wireframe off; backbone off; select :A; color blue; select :B; color red; "); </script>
+</td>
+<td>
+<b>Superposition of two proteins with ligands and solvents (when available)</b><br>
+<script type="text/javascript">jmolInitialize("../../jmol/");
+jmolSetAppletColor("#000000"); jmolApplet(500, "load ./G1796650076158978.pdb; calculate structure rama; select all; cartoon only; select :A; color blue; select :B; color red; select ligand; wireframe 0.25l; select solvent; spacefill 0.25; "); </script>
+</td>
+</table>
+</ul>
+
+<body bgcolor=#e0e0f8><h2>Document downloads</h2>
+<ul>
+<li>Click <a href=A1796650076158978.pdb>A1796650076158978.pdb</a> to download the first structure (ESMFold.pdb) that you submitted.
+<li>Click <a href=B1796650076158978.pdb>B1796650076158978.pdb</a> to download the second structure (AlphaFold2.pdb) that you submitted.
+<li>Click <a href=C1796650076158978.pdb>C1796650076158978.pdb</a> to download a Rasmol script file to 
+      show the superposed Ca-traces in the aligned regions 
+      (To view the structure superposition, please run 'rasmol -script C1796650076158978').
+<li>Click <a href=D1796650076158978.pdb>D1796650076158978.pdb</a> to download a Rasmol script file to 
+      show the superposed Ca-traces of entire chain 
+      (To view the structure superposition, please run 'rasmol -script D1796650076158978').
+<li>Click <a href=E1796650076158978.pdb>E1796650076158978.pdb</a> to download a Rasmol script file to 
+      show the superposed full-atom structure in the aligned region 
+     (To view the structure superposition, please run 'rasmol -script E1796650076158978').
+<li>Click <a href=F1796650076158978.pdb>F1796650076158978.pdb</a> to download a Rasmol script file to 
+      show the superposed full-atom structure of the entire chain 
+      (To view the structure superposition, please run 'rasmol -script F1796650076158978').
+<li>Click <a href=G1796650076158978.pdb>G1796650076158978.pdb</a> to download a Rasmol script file to 
+      show the superposed full-atom structure of the entire chain with ligands/solvents
+      (To view the structure superposition, please run 'rasmol -script G1796650076158978').
+<p>All above files will be removed from the server after one month.
+</ul>
+<body bgcolor=#e0e0f8><h2>Reference:</h2>
+<ul>
+Y. Zhang, J. Skolnick, TM-align: A protein structure alignment algorithm based on TM-score, 
+Nucleic Acids Research, 2005 33: 2302-2309.<p>
+</ul>
+
+<a href=/TM-align/>Back to TM-align Homepage</a>
+<p>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a663df565c1fa17d',t:'MTc5NjY1MDA5NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a663df565c1fa17d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
