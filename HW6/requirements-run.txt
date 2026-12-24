@@ -1,0 +1,12 @@
+# Core Python package versions recorded in the completed Colab run.
+# Python 3.13.18, Linux x86_64; see environment.txt for the full environment.
+# Vina 1.2.7 is a separate executable, installed by the notebook.
+rdkit==2026.9.3
+meeko==0.9.0
+gemmi==0.7.5
+scipy==1.16.3
+numpy==2.4.6
+openbabel-wheel==3.1.1.23
+pymol-open-source==3.2.0a0
+pillow==13.0.0
+ipython==7.34.0

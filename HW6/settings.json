@@ -1,0 +1,45 @@
+{
+  "student": "Фиткулин Ильдар Ринатович",
+  "ligand": "sildenafil",
+  "smiles": "CCCC1=NN(C)C2=C1N=C(NC2=O)C1=CC(=CC=C1OCC)S(=O)(=O)N1CCN(C)CC1",
+  "pdb_id": "1RKP",
+  "chain": "A",
+  "seed": 42,
+  "exhaustiveness": 32,
+  "n_poses": 10,
+  "cpu": 2,
+  "box_center": [
+    43.76593750000001,
+    15.553812500000001,
+    48.4273125
+  ],
+  "box_size": [
+    26.0,
+    26.0,
+    26.0
+  ],
+  "scoring": "vina",
+  "receptor_pH": 7.4,
+  "ligand_formal_charge": 0,
+  "metals_retained": [
+    "Zn",
+    "Mg"
+  ],
+  "waters_retained": false,
+  "box_reference": "centroid of IBM A 201 heavy atoms",
+  "versions": {
+    "rdkit": "2026.9.3",
+    "meeko": "0.9.0",
+    "gemmi": "0.7.5",
+    "scipy": "1.16.3",
+    "openbabel-wheel": "3.1.1.23",
+    "pymol-open-source": "3.2.0a0",
+    "numpy": "2.4.6",
+    "vina_cli": "AutoDock Vina v1.2.7"
+  },
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "vina_binary_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_linux_x86_64",
+  "vina_binary_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644",
+  "pdb_sha256": "39faa8a9890ae67a1f03248154400a012d9a2a3e69f5b536a01d925535edfaaa"
+}
